@@ -1,0 +1,1 @@
+print("OpenAI API skipped as per assignment choice")
